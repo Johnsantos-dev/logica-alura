@@ -1,0 +1,31 @@
+Johnnatan, sua resposta está correta, parabéns! Você conseguiu transformar o trecho de código utilizando o operador ternário de forma adequada.
+
+O operador ternário é uma forma concisa de escrever uma estrutura de decisão if-else em uma única linha de código. Ele segue a sintaxe: condição ? valorSeVerdadeiro : valorSeFalso.
+
+No seu exemplo, a condição quantidadePessoas == 1 é avaliada. Se for verdadeira, o valor "pessoa" é atribuído à variável palavraPessoa. Caso contrário, o valor "pessoas" é atribuído. Dessa forma, você conseguiu obter o mesmo resultado do código if-else, porém de maneira mais compacta e legível.
+
+Continue praticando e aprimorando seus conhecimentos em JavaScript. Você está no caminho certo!
+
+https://github.com/alura-cursos/logica-js/tree/desafio_2
+
+https://github.com/alura-cursos/logica-js/tree/desafio_3
+
+resolução dos desafios:
+https://github.com/alura-cursos/logica-js/tree/desafios
+
+https://www.w3schools.com/js/default.asp
+
+
+ssh-keygen -t ed25519 -c "johnnatansantos31@gmail.com"
+
+
+
+
+
+
+
+
+
+
+
+
